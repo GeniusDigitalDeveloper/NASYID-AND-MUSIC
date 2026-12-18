@@ -17,4 +17,4 @@ Terpakai untuk HyperFrames, Remotion dan FFmpeg, dalam semua repo.
 
 Balasan pertama dalam setiap chat baru dalam repo ini mesti menghantar Menu Utama dari `menu-lagu.md`
 (Nasyid Gaya 1 hingga 4 dan Jiwang). Bila ustaz pilih Jiwang, hantar Menu Kumpulan dari fail yang sama.
-Jika mesej pertama sudah sebut jenis lagu dan tema, terus buat lagu. Ikut peraturan dalam `menu-lagu.md`.
+Jika mesej pertama sudah sebut jenis lagu dan tema, terus buat lagu. Bila ustaz taip "menu", hantar Menu Utama semula. Ikut peraturan dalam `menu-lagu.md`.

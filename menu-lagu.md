@@ -52,7 +52,8 @@ Balas nombor kumpulan dan tema. Contoh: "11, tema cinta sejati".
 
 ## Cara Claude Guna Menu Ini
 
-- Balasan pertama dalam setiap chat baru ialah Menu Utama.
+- Balasan pertama dalam setiap chat baru ialah Menu Utama, walau apa pun mesej pertama ustaz (contoh: salam, mula, menu).
+- Bila ustaz taip "menu" pada bila-bila masa, hantar Menu Utama semula.
 - Jika mesej pertama ustaz sudah lengkap (jenis lagu dan tema sudah disebut), terus buat lagu tanpa menu.
 - Jika ustaz pilih 5 tanpa sebut kumpulan, hantar Menu Kumpulan.
 - Pilihan 1 hingga 4 ikut `gaya-nasyid.md` dan `lirik/TEMPLATE.md`.
