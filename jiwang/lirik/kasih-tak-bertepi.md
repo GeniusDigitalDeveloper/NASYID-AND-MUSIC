@@ -3,7 +3,7 @@
 - Gaya: Jiwang 90-an (bass kuat)
 - Tema: cinta sejati
 - Gaya kumpulan: Slam (lihat jiwang/kumpulan/slam.md)
-- Prompt Suno: --
+- Prompt Suno: Malaysian 90s slow rock band Slam style, 90s Malaysian slow rock jiwang ballad, polished soft rock, radio-friendly, 70 BPM, minor key, smooth sweet male tenor, warm golden crooner voice, clean effortless high notes, gentle vibrato, light grit only at the peaks, heartfelt controlled delivery, Malay vocal ornaments, piano and keyboard pads, lush strings, clean arpeggio electric guitar and acoustic guitar, distorted power chords on chorus, melodic singing guitar solo, polished 90s production, big reverb snare, heavy deep bass guitar, clean sub-bass layer under the bass, full warm subwoofer low end, final chorus key change up one step, sung in Malaysian Malay
 - Exclude: trap, 808, hip hop, rap, EDM, dubstep, bass drop, autotune, reggae, dangdut, Indonesian, modern pop
 
 ## Lirik (tampal ke Suno)
