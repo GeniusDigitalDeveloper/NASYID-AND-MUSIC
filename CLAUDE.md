@@ -12,3 +12,9 @@ Pengecualian: teks **dalam infografik** (label, angka, carta) ikut gaya infograf
 Jika teks latar watak sedang bercakap, ia kekal Poppins Bold + biru air cerah.
 Terpakai untuk HyperFrames, Remotion dan FFmpeg, dalam semua repo.
 <!-- claude-kit:tamat -->
+
+## Menu awal setiap chat baru
+
+Balasan pertama dalam setiap chat baru dalam repo ini mesti menghantar Menu Utama dari `menu-lagu.md`
+(Nasyid Gaya 1 hingga 4 dan Jiwang). Bila ustaz pilih Jiwang, hantar Menu Kumpulan dari fail yang sama.
+Jika mesej pertama sudah sebut jenis lagu dan tema, terus buat lagu. Ikut peraturan dalam `menu-lagu.md`.

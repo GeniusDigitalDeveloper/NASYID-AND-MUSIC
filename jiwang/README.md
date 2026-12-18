@@ -8,7 +8,7 @@ ditambah bass tebal dan sub-bass yang terasa pada subwoofer, menggunakan Suno AI
 - `gaya-jiwang.md` - panduan bunyi, struktur lagu, cara menulis lirik dan prompt Suno siap guna
 - `lirik/TEMPLATE.md` - templat lirik dengan tag dan arahan muzik Suno
 - `lirik/` - simpan setiap lagu baharu di sini (satu fail satu lagu)
-- `kumpulan/` - profil bunyi 19 kumpulan rock 80-an dan 90-an, dengan Style Prompt siap guna
+- `kumpulan/` - profil bunyi 19 kumpulan (senarai pilihan juga ada dalam `../menu-lagu.md`) rock 80-an dan 90-an, dengan Style Prompt siap guna
 - `rujukan/analisis-jiwang-90an.md` - laporan research penuh dengan sumber
 - `rujukan/kumpulan-rock/` - nota research kumpulan rock dengan sumber
 
