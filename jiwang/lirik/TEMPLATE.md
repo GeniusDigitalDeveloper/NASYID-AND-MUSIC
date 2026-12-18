@@ -2,7 +2,8 @@
 
 - Gaya: Jiwang 90-an (bass kuat)
 - Tema: (contoh: rindu, perpisahan, setia, takdir)
-- Prompt Suno: (salin prompt utama atau varian dari gaya-jiwang.md)
+- Gaya kumpulan: (jika ada, contoh: Iklim; lihat folder kumpulan/)
+- Prompt Suno: (salin prompt utama atau varian dari gaya-jiwang.md, atau prompt dari profil kumpulan)
 - Exclude: (salin dari gaya-jiwang.md)
 
 Lirik ditulis secara umum. Jangan rujuk seorang yang khusus: tiada nama orang, nama tempat atau tarikh.

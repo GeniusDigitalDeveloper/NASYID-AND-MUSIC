@@ -158,7 +158,7 @@ Tetapan yang dicadangkan:
 - Variety 0, Style Influence tinggi, Weirdness rendah, jika ruangan itu ada.
 - Jika ada kawalan Duration, tetapkan sekitar 3:40.
 
-Nota: Jangan letak nama kumpulan atau penyanyi dalam prompt.
+Nota: Prompt umum ini tiada nama kumpulan. Untuk gaya kumpulan tertentu, guna prompt dalam folder `kumpulan/`, yang ada nama kumpulan dan versi sandaran tanpa nama. Jangan letak nama penyanyi, ahli kumpulan atau tajuk lagu asal.
 
 ---
 

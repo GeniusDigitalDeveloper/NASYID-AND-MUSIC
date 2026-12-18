@@ -1,0 +1,98 @@
+# Suno practice for imitating the style of 80s/90s Malaysian rock bands (v6 / v6.1, December 2026)
+
+Context on current models: Suno released the v6 family on 9 September 2026 (v6 and v6-wild for Pro/Premier, v6-mini for everyone), built on licensed music from Warner, BMG and Believe and replacing all older models — [Suno blog: Introducing v6](https://suno.com/blog/introducing-v6); [Axios](https://axios.com/2026/09/09/suno-v6-ai-music-warner-bmg); [MusicRadar](https://www.musicradar.com/music-tech/suno-has-rebuilt-its-ai-music-models-from-scratch-with-licensed-music). v6.1 and v6.1-wild were announced 14 December 2026 ("rolling out to subscribers today") — [Suno blog: v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration).
+
+## 1. How Suno handles artist/band names in the Style field
+
+### Takeaway
+Suno's only official statement is that "the names of well known artists or people" may stop a song from generating; it does not publish a name list, does not say whether it blocks or silently rewrites names, and says nothing about non-Western or lesser-known acts. That fits the user's experience: Malaysian band names probably aren't on whatever list Suno uses, so they go through. Whether the model actually *knows* those bands' sound is a separate, unverified question.
+
+### Cited Findings
+- Suno's official help article "Does Suno moderate songs?" lists, among content that may prevent a song from generating, "The names of well known artists or people" and "Copyrighted or trademarked terms"; it adds that Suno "will follow DMCA guidelines for copyrighted material flagged by the original owner." — [Suno Help: Does Suno moderate songs?](https://help.suno.com/en/articles/3198209)
+- The visible error when a prompt is blocked is "Prompt contained inappropriate material"; Suno "does not promise to identify the exact word that caused the block," and there is no dependable public "safe word list." The guide advises removing "artist, public-figure, song, album, brand and producer-name references from the Style side" and describing the sound instead (genre, era, tempo, instrumentation, vocal character, production). Published 15 May 2026, last reviewed 19 Nov 2026; notes Suno's Community Guidelines were updated 17 Nov 2026. — [Jack Righteous moderation guide](https://jackrighteous.com/en-us/blogs/guides-using-suno-ai-music-creation/suno-prompt-contained-inappropriate-material)
+- That same guide does NOT say Suno automatically replaces flagged words; it only says the user must rewrite them. — [Jack Righteous moderation guide](https://jackrighteous.com/en-us/blogs/guides-using-suno-ai-music-creation/suno-prompt-contained-inappropriate-material)
+- Community/third-party claims, with conflicting views: one guide lists artist names ("sounds like Adele") among things that "silently fail" in the Style field, and reports a case where the word "capo" was read as a rapper's name and swapped for German-rap tags (from search snippet only; not verified by fetch) — [roo.beehiiv: Suno artist style prompts](https://roo.beehiiv.com/p/suno-artist-style-prompts). Other guides say names are "filtered" or "either ignored or averaged against similar-sounding artists" — [roo.beehiiv prompt list 2026](https://roo.beehiiv.com/p/the-suno-ai-prompts-list-that-actually-works-2026-genre-artist-style-and-use-case). At least one 2026 guide claims artist names are the most reliable steering method — [roo.beehiiv complete guide 2026](https://roo.beehiiv.com/p/complete-suno-ai-prompt-guide-2026-301-styles-the-exact-formula-and-why-your-outputs-sound-random). These sources contradict each other.
+- An unofficial Suno field guide (covering v4 to v5.5) uses artist names in its own example prompts and treats an artist reference as a Persona "sonic anchor" layer, without saying whether names are blocked. — [mttkllr/suno-field-guide (GitHub)](https://github.com/mttkllr/suno-field-guide)
+- Academic evidence (not Suno-specific): name-free descriptors "consistently improve over the baseline and close a substantial portion of the name-free gap," but artist-name prompts still gave the strongest similarity (lowest FAD) in their tests. Sample: 15 reference excerpts per artist, 10 seeds, 5 descriptor sets. The paper notes that artist-name stylization "often conflicts with deployment policies of text-to-music platforms." — [arXiv 2509.00654, "The Name-Free Gap"](https://arxiv.org/html/2509.00654v1)
+- Suno says v6 trained only on new licensed data, not the data behind earlier versions. — [Suno blog: Introducing v6](https://suno.com/blog/introducing-v6); [Engadget](https://engadget.com/2251539/suno-trained-its-v6-ai-music-models-with-help-from-warner-and-bmg/)
+
+### Inferences
+- The official wording ("well known") suggests a list of famous names, not a full filter. That would explain why Malaysian band names (Search, Wings, May, Lefthanded, XPDC, etc.) get through for the user. But "not blocked" does not mean "understood". Since v6 retrained on a licensed catalogue (Warner/BMG/Believe), any Malaysian 80s/90s rock in that set is unknown, so a band name may add little or nothing beyond the surrounding descriptors.
+- Safest practice for the project: keep the band name if the user wants it (it works for them), but always pair it with a full descriptor set (genre, era, vocal type, guitar tone, production), so the prompt still works if the name is ignored or later starts being blocked. To test whether the name actually does anything, run the same prompt with and without the name on the same settings.
+- Avoid real song titles and members' names in the Style field. Copyrighted or trademarked terms and people's names are explicitly on Suno's moderation list.
+
+### Gaps
+- No official Suno page says whether names are blocked, silently stripped or replaced. Nothing official addresses non-Western/Malaysian names.
+- No reliable report (Reddit or otherwise) on whether v6/v6.1 has any audible knowledge of specific Malaysian rock bands.
+- Could not confirm the "capo" substitution anecdote beyond a search-result snippet.
+
+## 2. Describing a vocal TYPE so Suno produces a similar voice
+
+### Takeaway
+Community practice is consistent: put gender + range + timbre + delivery in the Style field (not in lyric brackets), lead with the most important traits, pick one main vocal quality plus one secondary one, and avoid contradictions. v6.1 is said to follow longer, more detailed prompts better. Rasp/grit words work only some of the time.
+
+### Cited Findings
+- Vocal-type descriptors work better in the Style field than as bracketed tags in the lyrics box; set Vocal Gender explicitly; use range words like "soprano," "baritone," "contralto." — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+- Field test in that guide: "gritty vocals" worked about 50% of the time; examples include "gentle vibrato" with "slight nasal quality," and "whisper-to-belt" as a dynamic range. — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+- Ordering: genre, then mood, lead instrument, vocal style, production, atmosphere. The first genre has the most influence and later tags have diminishing weight. Tag count: 3–5 for simple songs, 8–15 for detailed control, about 20 max. Emotion descriptors outperform technical ones. — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+- Another guide: key elements in the middle of a prompt "can get lost," so put them at the start and end; suggests about 4–7 descriptors (based on an unverified Reddit analysis); always specify vocal type or Suno "picks one, and often chooses wrong"; example "deep raspy male voice." — [roo.beehiiv: prompts that work in v5.5](https://roo.beehiiv.com/p/suno-ai-prompts-that-actually-work-in-v5-5-2026) (via search summary). Note the conflicting counts (4–7 vs 8–15).
+- Timbre vocabulary: "smoky," "airy," "bright," "nasal," "warm," "raspy," "velvety"; examples like "controlled vibrato" chorus and constraints such as avoiding extreme belting. — [Sider: Suno v5 vocal controls](https://sider.ai/blog/ai-tools/what-s-new-in-suno-v5-and-how-to-prompt-its-vocal-controls-like-a-pro)
+- Pick a primary vocal attribute (breathy / raspy / clear) and add one secondary (vibrato / restrained falsetto). Avoid contradictory pairs like "raw and breathy" with "studio-perfect tight pitch." — [CometAPI: how to instruct Suno v5](https://www.cometapi.com/how-to-instruct-suno-v5-with-lyrics/)
+- v6.1 "listens better to longer, more detailed prompts, especially if prompting for a specific part of a song," follows bracketed production cues more closely ("put it in brackets"), and pronounces words "across languages … more accurately and clearly." — [Suno blog: v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration)
+- v6 "better understands vocals, instrumentation, structure, mood, references, and overall feel" (no specific vocal controls documented). — [Suno blog: Introducing v6](https://suno.com/blog/introducing-v6)
+
+### Inferences
+- Suggested vocal block for Malay rock tenors (built from the cited vocabulary, not tested): "male high tenor, powerful belting chorus, raspy edge, wide vibrato on held notes, melismatic run at phrase ends, emotional Malay rock vocal". Put it right after genre/era. Keep it to one main trait (e.g. raspy belting) and one or two secondary traits.
+- Because v6.1 is said to handle Malay-language pronunciation better ("across languages"), v6.1 is likely the better choice for Malay lyrics. This rests on Suno's claim only.
+- Use section brackets in lyrics for vocal changes (e.g. [Chorus: high belted vocal], [Bridge: soft falsetto]). v6.1 claims better adherence to bracketed cues.
+
+### Gaps
+- No official Suno vocabulary list for vocal descriptors. No source tested "melisma"/"melismatic" in Suno specifically.
+- Descriptor-count advice is conflicting and comes from unverified community analysis.
+- No v6/v6.1-specific tests of rasp/vibrato words found; most guidance is from v5/v5.5.
+
+## 3. Features for consistent voice/style: Personas, Covers, Extend, uploads, references
+
+### Takeaway
+Personas (save a song's vocals and style and reuse them) are the main official tool for keeping a band "voice" consistent across many songs. v6 adds references (voice memo/image/video), section editing and mashups. Uploading copyrighted recordings is screened (Audible Magic) and Cover is meant for your own songs, so uploading original Malaysian band recordings to clone them is against the rules and likely to be blocked.
+
+### Cited Findings
+- Personas: save "the essence of a song, such as its vocals and style." Create via a song's More Actions > Create > Make Persona. Personas are "public by default" (can toggle private). Find them in Library > Personas or suno.com/me/personas. In Custom mode, choosing a Persona auto-fills its style into the Style of Music field. — [Suno Help: What are Personas?](https://help.suno.com/en/articles/3484161)
+- At launch (Oct 2024) Personas were in beta for Pro and Premier: 200 free Persona songs, then 10 credits each; public personas get their own page and can be used by others. Early reviews found it worked for distinct genres but "struggled to maintain vocal consistency across different tracks." — [Tom's Guide](https://www.tomsguide.com/ai/suno-launches-personas-heres-how-to-create-an-ai-artist); [Suno blog: Introducing Personas](https://suno.com/blog/personas). (Pricing is from 2024 and may have changed.)
+- Unofficial field guide (v5.5): a song made with a persona can't directly become a new persona (workaround: remaster or crop first). "Voices" (v5.5) lets paid users upload 15 s–4 min of their own singing with identity verification by reading a phrase aloud. At Audio Influence above about 20%, a Voice can bring the source track's style back in. Custom Models (Pro/Premier) train on 6+ of your own tracks, up to 3 per account, and you must own the rights. "Inspo" works best with 1–4 reference songs. — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+- v6 features: change one section or a single word/line with plain-language instructions; start from a written idea, voice memo, image or video; build a mashup from several of your songs; sample a riff and isolate an instrument. v6/v6-wild for Pro/Premier, v6-mini for everyone; generations up to 8 minutes. — [Suno blog: Introducing v6](https://suno.com/blog/introducing-v6); [alternativeto.net](https://alternativeto.net/news/2026/9/suno-launches-v6-with-song-editing-mashups-and-three-new-model-tiers/)
+- v6.1: less drift across long songs, better MIDI/melody conditioning, cleaner stems. v6.1-wild gives "more varied melodies every time you create." Third-party reports say a new "Variety" control sets how far v6.1 roams from the style prompt (0 = full control), and a generation is still 10 credits for two songs. — [Suno blog: v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration); Variety/credits from search summaries of [alternativeto.net](https://alternativeto.net/news/2026/12/suno-rolls-out-versions-6-1-and-6-1-wild-promising-crisper-vocals-and-finer-controls/) and [unite.ai](https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/) (not fetched)
+- Uploads: Suno integrated "Audible Magic's content identification technology directly into the user upload process" (Oct 2024) to keep the platform "focused on creating original music". The post does not say what happens on a match. — [Suno blog: Audible Magic](https://suno.com/blog/suno-partners-with-audible-magic). v6 announcement: Suno "added safeguards to screen uploaded audio files and lyrics for unauthorized use." — [Suno blog: Introducing v6](https://suno.com/blog/introducing-v6)
+- Third-party summaries say Suno's terms make the user responsible for upload rights, that Safety guidance prohibits "attempts to recreate existing songs or upload material you do not have rights to," and that Cover "should be used for songs you created — not another person's work." Users also report blocks on material they own. — [Jack Righteous: recreating famous songs](https://jackrighteous.com/en-us/blogs/guides-using-suno-ai-music-creation/recreate-iconic-tracks-using-suno-ai-case-study-of-diddy-s-missing-you); [Jack Righteous: Suno blocked my own song](https://jackrighteous.com/blogs/ai-music-distribution-guide/suno-blocked-my-own-song-copyright-upload-errors); [sunowatermark: why Suno blocks cover uploads](https://sunowatermark.com/blog/suno-cover-upload-blocked/) (search-summary level)
+- Cover remaster settings from the field guide: Weirdness 0, Style Influence 100, Audio Influence 100, minimal style field. — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+
+### Inferences
+- Recommended workflow for a "band sound": (1) generate original songs from a detailed descriptor prompt until one has the right vocal and guitar sound; (2) Make Persona from it, set to private; (3) reuse that Persona for the rest of the album, changing only lyrics and section brackets; (4) use v6 section editing to fix single choruses instead of regenerating whole songs. All of this stays within Suno's rules because only the user's own generations are reused.
+- Do not upload the original band's recordings (for Cover, Persona source, reference or mashup). They are copyrighted, the upload screen is built to catch them, and the rules prohibit it.
+
+### Gaps
+- Current (Dec 2026) Persona pricing/limits and whether Personas and Voices work with v6/v6.1 were not confirmed from an official page. The v6 help article (help.suno.com/en/articles/13924801) returned 404.
+- Upload length limits per plan (reported elsewhere as 60 s Basic / 8 min Pro-Premier) could not be traced to a specific fetched source.
+- No official documentation found for Extend behaviour in v6.
+
+## 4. Getting an authentic 80s/90s rock production sound; hair metal vs 90s slow rock
+
+### Takeaway
+No official Suno guidance exists. Community prompts converge on era plus concrete production words ("gated reverb snare," "big 80s arena sound," "wide stereo guitars," "deep reverb on vocals"). For ballads they add tempo (about 68–78 BPM), a final-chorus key change and a guitar solo. Rock tends to drift toward pop, so excluding pop/electronic/hip-hop helps.
+
+### Cited Findings
+- User-shared Suno prompts for 80s power ballads/hair metal: "big gated reverb drums, lush synth pads, emotional electric guitar solo, dramatic build-ups"; "chiming clean guitars in the verses, massive gated snares and sing-along gang vocals in the chorus"; "polished but warm 80s production, gated-reverb snare, shimmering guitars, wide anthemic space"; "Big 80s arena sound, Wide stereo guitars, deep reverb on vocals, gated ambience, dramatic dynamics"; "key change in final chorus"; 68–78 BPM for slow ballads. — [Suno playlists (search results)](https://suno.com/playlist/84b32371-fecd-4d9a-99e9-d92e28e432ac); see also [suno.com/playlist/04f333cb…](https://suno.com/playlist/04f333cb-b1fe-44d3-a68c-f9da2c0c04bc) (search-summary level; individual pages not fetched, so exact attribution per playlist is uncertain)
+- General formula: [Mood] + [Genre/Era] + [Key Instruments] + [Vocal Type] + [Production/Mix Tone] + [Tempo/Energy]. — [Medium: Ultimate Suno AI Prompt Guide](https://medium.com/@abhisheksd2003/the-ultimate-suno-ai-prompt-guide-with-clear-tested-examples-2d827ffe8b3a) (via search summary)
+- Rock: use specific terms ("Distorted Electric Guitar" over "Guitar"). Rock tends to pull toward pop, so exclude pop, electronic, hip-hop. Suggested sliders for rock: Weirdness 30–50%, Style Influence 80–100%. Example tags include "80s glam metal lead guitar," "nostalgic 80s." Use the Exclude field (Advanced Options), keep to about 2–3 exclusions, and write "no X" not "don't." — [suno-field-guide](https://github.com/mttkllr/suno-field-guide)
+- v6.1 follows bracketed production cues placed at specific moments (useful for [Guitar Solo], [Key Change], [Gang Vocals]). — [Suno blog: v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration)
+
+### Inferences
+- 80s Malaysian hair-metal / heavy rock (e.g. Search, early Wings era) style block (built from cited vocabulary, untested): "1980s hard rock, glam metal, Malay lyrics, high male tenor with raspy belting and wide vibrato, distorted electric guitar riffs, shredding lead guitar solo, gated reverb snare, big 80s arena sound, gang vocal chorus, analog tape warmth". Exclude: pop, electronic, hip-hop.
+- 90s Malaysian slow rock / "rock kapak" ballad style block (untested): "1990s Malay slow rock ballad, power ballad, 70 BPM, emotional high male tenor, melismatic phrasing, clean arpeggiated electric guitar verses, soaring distorted guitar solo, lush string pads, big reverb on vocals, key change in final chorus". Exclude: pop, EDM.
+- Main difference to encode: 80s = faster tempo, riff-driven, gated snare, synth/arena reverb, gang vocals. 90s slow rock = slow tempo, clean arpeggio verses, strings/pads, long emotional solo, key-change climax. These are inferences from genre conventions plus the cited community tags, not tested Suno results.
+- Use low Variety (v6.1) or low Weirdness for faithful genre output. Use v6.1-wild only for exploration.
+
+### Gaps
+- No source tested whether year-specific phrases ("1988 analog production," "recorded in 1992") work better than decade words in Suno. No controlled comparisons found.
+- No sources specific to Malaysian/Southeast Asian rock prompting in Suno.
+- No v6/v6.1-specific community testing of 80s/90s production tags found (most examples predate v6 or are undated playlists).
