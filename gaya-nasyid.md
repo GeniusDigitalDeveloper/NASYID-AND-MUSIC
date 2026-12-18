@@ -71,15 +71,17 @@ Tip: Lapisan "oo" dan "aa" di belakang vokal utama memberi bunyi Inteam yang teb
 
 ## Struktur Lagu (Semua Gaya)
 
-1. Intro — selawat pendek atau perkusi (4–8 bar)
-2. Bait 1
-3. Pra-korus (pilihan)
+1. Intro — selawat pendek, perkusi atau humming (4–8 bar)
+2. Bait 1 dan Bait 2 — rangkap-rangkap cerita
+3. Pra-korus — bina rasa sebelum korus
 4. Korus — mudah diingat
-5. Bait 2
-6. Korus
-7. Jambatan — boleh guna frasa Arab atau zikir
-8. Korus akhir — harmoni penuh, boleh naik kunci
-9. Outro — ulang baris korus perlahan atau selawat
+5. Jeda muzik — alat muzik dimainkan tanpa vokal (Gaya 4: humming). Korus tidak terus bersambung ke bait seterusnya. Dalam Suno, tulis `[Instrumental Break]` dan di bawahnya arahan panjang serta alat muzik, contoh `[8 bars; rebana and acoustic guitar, no vocals]`. Tag kosong boleh jadi terlalu pendek.
+6. Pra-korus terakhir
+7. Korus akhir — harmoni penuh, boleh naik kunci
+8. Pra-penutup — boleh guna frasa Arab, zikir atau doa. Dalam Suno, tulis `[Bridge]` dan di bawahnya `[pre-ending; ...]`.
+9. Penutup — ulang baris korus perlahan atau selawat
+
+Lirik ditulis secara umum, tidak merujuk seorang yang khusus. Contoh: lagu ibu bercerita tentang semua ibu, bukan "ibuku".
 
 ---
 
@@ -106,7 +108,7 @@ contemporary Malay nasyid, male a cappella, tight 5-part harmony, deep bass voca
 ```
 
 Nota: Jangan letak nama kumpulan atau penyanyi dalam prompt.
-Dalam ruangan lirik, guna tag [Intro], [Verse], [Chorus], [Bridge], [Outro].
+Dalam ruangan lirik, guna tag [Intro], [Verse], [Pre-Chorus], [Chorus], [Instrumental Break], [Final Chorus], [Bridge], [Outro], [End]. Arahan muzik ditulis dalam kurungan siku pada baris sendiri di bawah tag bahagian. Kurungan biasa ( ) hanya untuk vokal latar.
 
 ---
 

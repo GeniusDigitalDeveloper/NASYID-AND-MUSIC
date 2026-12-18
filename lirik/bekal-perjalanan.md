@@ -16,6 +16,12 @@ Siang berganti malam dan pagi
 Usia dipinjam takkan kembali
 Ke mana arah langkah kaki ini?
 
+[Verse 2]
+Yang muda juga pergi dahulu
+Ajal tak pernah memberi tahu
+Pintu taubat terbuka untukmu
+Ketuklah sebelum masa berlalu
+
 [Pre-Chorus]
 Sebelum tiba hari perhitungan
 Isilah bekal di sepanjang jalan
@@ -26,30 +32,25 @@ Solat dan sabar jadi teman
 Harta dan saudara ditinggalkan
 Amal sahaja yang menemankan
 
-[Verse 2]
-Yang muda juga pergi dahulu
-Ajal tak pernah memberi tahu
-Pintu taubat terbuka untukmu
-Ketuklah sebelum masa berlalu
+[Instrumental Break]
+[8 bars; rebana, gendang and acoustic guitar carry the melody, no vocals]
 
-[Chorus]
-Bawalah bekal perjalanan
-Solat dan sabar jadi teman
-Harta dan saudara ditinggalkan
-Amal sahaja yang menemankan
-
-[Bridge]
-Astaghfirullah, astaghfirullah
-Ampuni dosa kami, ya Allah
-Astaghfirullah, astaghfirullah
-Kepada-Mu jua kami berserah
+[Pre-Chorus]
+Sebelum tiba hari perhitungan
+Isilah bekal di sepanjang jalan
 
 [Final Chorus]
 Bawalah bekal perjalanan
 Solat dan sabar jadi teman
 Harta dan saudara ditinggalkan
 Amal sahaja yang menemankan
-Amal sahaja yang menemankan
+
+[Bridge]
+[pre-ending; slower, unison voices, zikir]
+Astaghfirullah, astaghfirullah
+Ampuni dosa kami, ya Allah
+Astaghfirullah, astaghfirullah
+Kepada-Mu jua kami berserah
 
 [Outro]
 Amal sahaja yang menemankan

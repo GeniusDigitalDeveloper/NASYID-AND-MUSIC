@@ -10,47 +10,50 @@
 (Oo... oo...)
 
 [Verse 1]
-Masih kuingat malam yang sunyi
-Ibu berjaga tak lena tidurnya
-Tangan yang kasar menyapu dahi
-Bisikkan doa untuk anaknya
-
-[Pre-Chorus]
-Penatnya ibu tak pernah dikata
-Hanya senyuman yang selalu ada
-
-[Chorus]
-Ibu, maafkan anakmu ini
-Terlalu lewat untuk mengerti
-Sejadahmu masih di sini
-Tapi doamu tak kudengar lagi
+Di setiap rumah ada sejadah
+Terbentang lusuh di hujung malam
+Di situlah ibu bersujud lelah
+Doa untuk anak tak pernah padam
 
 [Verse 2]
-Aku merantau mengejar dunia
-Panggilanmu kubiar berlalu
-Kini pulangku hanya ke pusara
-Menyiram tanah merah yang membisu
+Tangan yang kasar menyuap nasi
+Mata yang letih menjaga kita
+Tak pernah ibu meminta gaji
+Cukup melihat anaknya gembira
+
+[Pre-Chorus]
+Anak membesar lalu pergi
+Tinggal ibu menunggu sendiri
 
 [Chorus]
-Ibu, maafkan anakmu ini
-Terlalu lewat untuk mengerti
-Sejadahmu masih di sini
-Tapi doamu tak kudengar lagi
+Di atas sejadah ibu berdoa
+Tiada siapa yang mendengarnya
+Hanya Tuhan yang tahu isinya
+Setiap nama anak disebutnya
 
-[Bridge]
-Allahummaghfir laha warhamha
-Ampunilah ibuku, ya Allah
-Luaskan kuburnya, beri cahaya
-Pertemukan kami di syurga sana
+[Instrumental Break]
+[8 bars; piano and soft strings carry the melody, no vocals]
+
+[Pre-Chorus]
+Anak membesar lalu pergi
+Tinggal ibu menunggu sendiri
 
 [Final Chorus]
-Ibu, maafkan anakmu ini
-Terlalu lewat untuk mengerti
-Di sejadahmu kini aku berdiri
-Menyambung doamu yang tak pernah henti
+[key change up one semitone; full backing harmonies]
+Di atas sejadah ibu berdoa
+Tiada siapa yang mendengarnya
+Hanya Tuhan yang tahu isinya
+Setiap nama anak disebutnya
+
+[Bridge]
+[pre-ending; band drops to piano and soft strings, quiet then rising]
+Pulanglah sebelum terlambat
+Selagi sejadah masih terbentang
+Ciumlah tangan ibu yang penat
+Yang menyebut namamu setiap malam
 
 [Outro]
-Ibu, maafkan anakmu ini
-Allahummaghfir laha warhamha
+Di atas sejadah ibu berdoa
+Rabbirhamhuma kama rabbayani saghira
 
 [End]
