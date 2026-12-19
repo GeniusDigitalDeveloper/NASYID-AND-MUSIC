@@ -1,6 +1,7 @@
 # Profil Kumpulan Rock 80-an dan 90-an
 
-Folder ini simpan gaya bunyi setiap kumpulan rock Malaysia dan Singapura era 80-an dan 90-an.
+Folder ini simpan gaya bunyi setiap kumpulan rock Malaysia dan Singapura era 80-an dan 90-an,
+serta penyanyi solo yang ustaz minta (contoh: Pak Long).
 Bila nak lagu jiwang ikut gaya satu kumpulan, sebut sahaja nama kumpulan itu. Lirik tetap ikut
 struktur dan peraturan dalam `../gaya-jiwang.md`, cuma Style Prompt diambil dari profil kumpulan.
 
@@ -27,6 +28,7 @@ struktur dan peraturan dalam `../gaya-jiwang.md`, cuma Style Prompt diambil dari
 | Mega | 90-an | Pop rock, warna blues dan jazz | Melodik bertenaga | `mega.md` |
 | Cromok | Hujung 80-an, 90-an | Thrash metal (jauh dari jiwang) | Serak, nada rendah kerongkong | `cromok.md` |
 | Spider | Hujung 90-an | Pop rock, ska, punk | Santai dan mesra | `spider.md` |
+| Pak Long (penyanyi solo) | 2000-an | Pop etnik, balada gitar akustik, rentak berayun | Lelaki dewasa, hangat, bercerita (anggaran) | `pak-long.md` |
 
 ## Cara Guna dalam Suno
 
@@ -53,4 +55,4 @@ belum dikaji. Minta sahaja kalau perlukan salah satu, nanti aku kaji lebih lanju
 
 ## Sumber
 
-Nota research penuh dengan pautan ada dalam `../rujukan/kumpulan-rock/`.
+Nota research penuh dengan pautan ada dalam `../rujukan/kumpulan-rock/`. Analisis Pak Long ada dalam `../rujukan/analisis-pak-long.md`.

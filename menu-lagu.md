@@ -47,6 +47,9 @@ Kumpulan 90-an:
 19. Cromok
 20. Spider
 
+Penyanyi solo:
+21. Pak Long (pop etnik, balada gitar akustik)
+
 Balas nombor kumpulan dan tema. Contoh: "11, tema cinta sejati".
 ```
 
@@ -59,4 +62,4 @@ Balas nombor kumpulan dan tema. Contoh: "11, tema cinta sejati".
 - Pilihan 1 hingga 4 ikut `gaya-nasyid.md` dan `lirik/TEMPLATE.md`.
 - Pilihan 5 ikut `jiwang/gaya-jiwang.md` dan `jiwang/lirik/TEMPLATE.md`. Style Prompt diambil dari `jiwang/kumpulan/` mengikut kumpulan yang dipilih, atau dari `jiwang/gaya-jiwang.md` jika pilih 0.
 - Jawapan lagu sentiasa dalam tiga bahagian: Tajuk, Lirik, Style Prompt.
-- Bila kumpulan baharu ditambah dalam `jiwang/kumpulan/`, tambah juga dalam Menu Kumpulan.
+- Bila kumpulan atau penyanyi baharu ditambah dalam `jiwang/kumpulan/`, tambah juga dalam Menu Kumpulan.
